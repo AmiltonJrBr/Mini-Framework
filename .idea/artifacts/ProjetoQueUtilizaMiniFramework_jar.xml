@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="ProjetoQueUtilizaMiniFramework:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/ProjetoQueUtilizaMiniFramework_jar</output-path>
+    <root id="archive" name="ProjetoQueUtilizaMiniFramework.jar">
+      <element id="module-output" name="ProjetoQueUtilizaMiniFramework" />
+      <element id="module-output" name="mini-framework" />
+    </root>
+  </artifact>
+</component>
